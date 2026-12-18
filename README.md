@@ -17,7 +17,7 @@ See [CASE-STUDY.md](CASE-STUDY.md) for the access matrix, workflow diagram and f
 
 ## Plan and progress
 - [x] Created the repo, company design, access matrix and workflow diagram
-- [ ] Created the 50 identities with a PowerShell script
+- [x] Created the 50 identities with a PowerShell script
 - [ ] Assigned department groups and privileged roles
 - [ ] Ran the transfer, contractor and leaver scenarios
 - [ ] Ran the access review and wrote the audit findings
