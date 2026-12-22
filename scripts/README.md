@@ -35,3 +35,9 @@ Sign in with an admin account when the browser opens, and approve the permission
 - This script changes things in the tenant, so I use `-DryRun` first.
 - All new users share the same temporary password until they sign in for the first time. That is fine for a lab and not good practice in a real company.
 - The employees are fictional.
+
+
+## Add-HelpdeskRole.ps1
+Assigns the Helpdesk Administrator role to three helpdesk analysts (sbankole, jumeh, roladipo) using Microsoft Graph PowerShell.
+- Needs the Microsoft.Graph.Identity.Governance module and the RoleManagement.ReadWrite.Directory permission.
+- The assignment is permanent (active). On the Free license I cannot make it eligible or time-limited.
