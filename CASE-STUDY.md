@@ -17,7 +17,7 @@ All contractors are also members of GRP-Contractors, with an end date recorded.
 | Finance staff | GRP-Finance | Finance applications and shared folders | None |
 | HR staff | GRP-HR | HR records and HR systems | None |
 | IT staff | GRP-IT | IT tools and documentation | None |
-| Helpdesk analysts | GRP-IT | IT tools | Helpdesk Administrator role (reviewed regularly) |
+| Helpdesk analysts | GRP-IT | IT tools | Helpdesk Administrator role (assigned directly with a script, reviewed in each access review) |
 | Contractors | Department group plus GRP-Contractors | Limited to their project | None, and access ends on the contract end date |
 
 ## Workflow
