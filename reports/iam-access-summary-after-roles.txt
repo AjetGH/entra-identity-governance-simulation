@@ -1,0 +1,16 @@
+IAM access report summary
+Generated: 2026-12-23 00:21
+
+Total users: 55
+Disabled accounts: 1
+Users with administrative roles: 5
+Guest users: 0
+
+Audit flags
+- Disabled accounts that still have group access: 0
+- Enabled accounts with no group membership: 2
+    Lab Admin
+    subscription owner
+- Enabled accounts with no department set: 2
+    Lab Admin
+    subscription owner
